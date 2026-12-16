@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence
+             https://jakarta.ee/xml/ns/persistence/persistence_3_2.xsd"
+             version="3.2">
+
+    <!-- Unité de persistance utilisée dans JpaUtil.java -->
+    <persistence-unit name="BiblioPU" transaction-type="RESOURCE_LOCAL">
+
+        <!-- Hibernate est notre fournisseur JPA -->
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- Classe Java qui représente la table ETUDIANT -->
+        <class>be.bloc3.biblio1.model.Etudiant</class>
+
+        <properties>
+
+            <!-- ================================== -->
+            <!-- CONNEXION ORACLE AI DATABASE 26ai FREE -->
+            <!-- ================================== -->
+
+            <!-- Classe du pilote JDBC Oracle (fournie par ojdbc17) -->
+            <property name="jakarta.persistence.jdbc.driver"
+                      value="oracle.jdbc.OracleDriver"/>
+
+            <!-- Format : jdbc:oracle:thin:@//HÔTE:PORT/NOM_DE_SERVICE
+                 - localhost : Oracle est installé sur le même PC
+                 - 1521      : port par défaut du listener Oracle
+                 - FREEPDB1  : la base "pluggable" (PDB) créée à l'installation.
+                 ATTENTION : c'est un NOM DE SERVICE (après "/"), pas un SID. -->
+            <property name="jakarta.persistence.jdbc.url"
+                      value="jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS=(PROTOCOL=TCP)(HOST=mons-oracle19.condorcet.be)(PORT=1521))(CONNECT_DATA=(SID=orcl)))"/>
+
+            <!-- Sous Oracle, "base BiblioDB" = schéma BIBLIODB = utilisateur BIBLIODB.
+                 Le mot de passe est sensible à la casse. -->
+            <property name="jakarta.persistence.jdbc.user"
+                      value="ORA53"/>
+
+            <property name="jakarta.persistence.jdbc.password"
+                      value="oracle"/>
+
+
+            <!-- ================================== -->
+            <!-- CONFIGURATION HIBERNATE -->
+            <!-- ================================== -->
+
+            <!-- Dialecte : Hibernate 7 détecte Oracle tout seul grâce à la connexion.
+                 Le préciser déclenche seulement un avertissement (HHH90000025).
+                 On le laisse en commentaire pour mémoire :
+            <property name="hibernate.dialect"
+                      value="org.hibernate.dialect.OracleDialect"/>
+            -->
+
+            <!--
+                update :
+                crée les tables manquantes et met à jour
+                le schéma pendant le développement.
+                Créer automatiquement la table ETUDIANTS
+            -->
+            <property name="hibernate.hbm2ddl.auto"
+                      value="update"/>
+
+            <!-- Afficher les requêtes SQL dans la console -->
+            <property name="hibernate.show_sql"
+                      value="true"/>
+
+            <!-- Présenter les requêtes SQL sur plusieurs lignes -->
+            <property name="hibernate.format_sql"
+                      value="true"/>
+
+        </properties>
+
+    </persistence-unit>
+
+</persistence>

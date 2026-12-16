@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1792b48d-5736-4035-8891-b6fed3b8f00d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <execution>
+        <execution>
+          <execution>
+            <execution>
+              <execution>
+                <execution>
+                  <execution>
+                    <execution>
+                      <execution>
+                        <execution>
+                          <execution />
+                        </execution>
+                      </execution>
+                    </execution>
+                  </execution>
+                </execution>
+              </execution>
+            </execution>
+          </execution>
+        </execution>
+      </execution>
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Enum" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="6.277240426454047E-26" />
+      <entry key="MS500" value="9.11074208888694E-6" />
+      <entry key="S2" value="0.054939972556986696" />
+      <entry key="S5" value="0.31329646412495227" />
+      <entry key="S10" value="0.5602294038770169" />
+      <entry key="S30" value="1.072592182868594" />
+      <entry key="S60" value="2.3258942412877226" />
+      <entry key="M2" value="5.120193081723721" />
+      <entry key="M5" value="13.874154406344976" />
+      <entry key="M10" value="29.642095748177915" />
+      <entry key="M15" value="44.887598222497076" />
+      <entry key="M30" value="80.9302637926743" />
+      <entry key="H1" value="119.8869853598878" />
+      <entry key="H2" value="150.44716285800376" />
+      <entry key="H4" value="169.92358676644164" />
+      <entry key="D1" value="188.87296315754492" />
+      <entry key="W1" value="192.40309549349462" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000101496134" />
+      <entry key="S2" value="1.0100371952818046" />
+      <entry key="S5" value="1.1587248616881471" />
+      <entry key="S10" value="1.3984580512534595" />
+      <entry key="S30" value="1.7976391848026894" />
+      <entry key="S60" value="2.4469711471923596" />
+      <entry key="M2" value="4.532116874832733" />
+      <entry key="M5" value="11.135481373879152" />
+      <entry key="M10" value="21.729093482135955" />
+      <entry key="M15" value="32.291451928522676" />
+      <entry key="M30" value="58.488006716558736" />
+      <entry key="H1" value="87.4696020023548" />
+      <entry key="H2" value="110.2870575361725" />
+      <entry key="H4" value="124.81583832901703" />
+      <entry key="D1" value="138.92954616128168" />
+      <entry key="W1" value="141.55599188990684" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.5094180868299475E-9" />
+      <entry key="MS500" value="0.01905230150993217" />
+      <entry key="S2" value="0.4119962581956038" />
+      <entry key="S5" value="1.0612928568352447" />
+      <entry key="S10" value="1.6887611031011416" />
+      <entry key="S30" value="2.7405958047730876" />
+      <entry key="S60" value="4.662131570526166" />
+      <entry key="M2" value="9.540804576719186" />
+      <entry key="M5" value="24.89986888345507" />
+      <entry key="M10" value="51.264323584069764" />
+      <entry key="M15" value="77.07595462377446" />
+      <entry key="M30" value="139.33010456171687" />
+      <entry key="H1" value="207.29309307683377" />
+      <entry key="H2" value="260.6949431358715" />
+      <entry key="H4" value="294.7174016506464" />
+      <entry key="D1" value="327.79845359390754" />
+      <entry key="W1" value="333.95849776636135" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MsEAkl73g3CnAkkvtyC5O3LaEN" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Biblio1.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Launcher.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/lobeo/Desktop/COURS/Progra-Avan/Biblio1&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1792b48d-5736-4035-8891-b6fed3b8f00d" name="Changes" comment="" />
+      <created>1796130735459</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796130735459</updated>
+      <workItem from="1796130736529" duration="7804000" />
+      <workItem from="1796826424910" duration="625000" />
+      <workItem from="1796896212455" duration="666000" />
+      <workItem from="1796897831551" duration="35000" />
+      <workItem from="1796897877472" duration="18000" />
+      <workItem from="1796897908734" duration="7000" />
+      <workItem from="1796897923761" duration="17000" />
+      <workItem from="1796897953545" duration="325000" />
+      <workItem from="1797254672853" duration="2224000" />
+      <workItem from="1797256990164" duration="1489000" />
+      <workItem from="1797377650099" duration="5144000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

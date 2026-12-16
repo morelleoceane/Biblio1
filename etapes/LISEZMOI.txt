@@ -1,0 +1,40 @@
+DOSSIER "etapes" : versions intermédiaires des fichiers, étape par étape
+=====================================================================
+
+Le projet complet (dossier src/) correspond à la version FINALE (étape 9).
+Ce dossier contient les versions des fichiers telles qu'elles sont
+à la fin de chaque étape du document du TP. Utile pour :
+  - un étudiant qui a pris du retard (repartir d'une étape propre) ;
+  - l'enseignant (corrigé de chaque étape).
+
+Étape 1 : projet + fenêtre minimale
+   etape1/pom.xml                -> pom.xml (JavaFX seul)
+   etape1/module-info.java       -> src/main/java/module-info.java
+   etape1/Biblio1.java           -> src/main/java/be/bloc3/biblio1/
+   etape1/Biblio1Controller.java -> src/main/java/be/bloc3/biblio1/
+   etape1/hello-view.fxml        -> src/main/resources/be/bloc3/biblio1/
+   (Launcher.java : version finale, identique à toutes les étapes)
+
+Étape 2 : classe modèle (sans JPA)
+   etape2/Etudiant.java          -> src/main/java/be/bloc3/biblio1/model/
+
+Étape 3 : interface complète
+   hello-view.fxml               -> version finale (src/main/resources/...)
+   etape3/Biblio1Controller.java -> contrôleur "squelette"
+
+Étape 4 : logique du formulaire, données en mémoire
+   etape4/Biblio1Controller.java
+
+Étape 6 : JPA / Hibernate / Oracle
+   versions finales de : pom.xml, module-info.java, persistence.xml,
+   db.properties, JpaUtil.java, Etudiant.java, Biblio1.java
+   (le contrôleur reste celui de l'étape 4)
+
+Étape 7 : enregistrer dans Oracle
+   etape7/EtudiantDAO.java, etape7/Biblio1Controller.java
+
+Étape 8 : recharger la liste au démarrage
+   etape8/EtudiantDAO.java, etape8/Biblio1Controller.java
+
+Étape 9 : supprimer dans Oracle (+ modifier)
+   versions finales de EtudiantDAO.java et Biblio1Controller.java

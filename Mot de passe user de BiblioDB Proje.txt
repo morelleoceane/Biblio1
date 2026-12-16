@@ -1,0 +1,4 @@
+Oracle AI Database 26ai Free - projet Biblio1
+Service (PDB) : FREEPDB1   Hôte : localhost   Port : 1521
+Utilisateur (= schéma BiblioDB) : BIBLIODB
+Mot de passe : Projetbiblio2026*

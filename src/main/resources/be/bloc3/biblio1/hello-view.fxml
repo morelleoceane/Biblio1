@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ================================================================
+     hello-view.fxml : TOUTE L'INTERFACE de l'exercice (layouts + contrôles).
+     Chemin obligatoire : src/main/resources/be/bloc3/biblio1/hello-view.fxml
+
+     Arborescence des nœuds  :
+
+     BorderPane (racine)
+     ├── TOP    : Label titre (centré)
+     ├── CENTER : VBox formulaire (espace 10, marge 20)
+     │     ├── HBox  : VBox(Nom) + VBox(Prénom)
+     │     ├── VBox  : numéro        ├── VBox : email
+     │     ├── VBox  : filière       ├── VBox : année (3 RadioButton dans une HBox)
+     │     └── 2 CheckBox (nouveautés, règlement)
+     ├── RIGHT  : VBox panneau de la liste (titre, ListView, compteur)
+     └── BOTTOM : VBox (message + HBox de 3 boutons)
+
+     Règle : une zone du BorderPane ne contient QU'UN SEUL nœud.
+     C'est pourquoi chaque zone contient un layout (VBox) qui en contient d'autres.
+
+     Les attributs fx:id relient un élément du FXML à l'attribut @FXML
+     du même nom dans Biblio1Controller.java (mêmes lettres, majuscules comprises).
+     ================================================================ -->
+
+<!-- Les imports : ce sont les mêmes classes que dans le code Java du corrigé. -->
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<!-- Racine : BorderPane = 5 zones (haut, gauche, centre, droite, bas).
+     fx:controller indique quelle classe Java gère cette interface. -->
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="be.bloc3.biblio1.Biblio1Controller">
+
+    <!-- Le ToggleGroup des boutons radio : un seul bouton du groupe peut être sélectionné.
+         fx:define déclare un objet qui n'est PAS affiché ; les RadioButton y font référence avec $groupeAnnée. -->
+    <fx:define>
+        <ToggleGroup fx:id="groupeAnnee"/>
+    </fx:define>
+
+    <!-- ===================== ZONE HAUT : le titre ===================== -->
+    <top>
+        <!-- BorderPane.alignment="CENTER" : le titre est centré dans sa zone
+             (équivalent de BorderPane.setAlignment(titre, Pos.CENTER)).
+             style = police Arial, taille 22, en gras (équivalent de Font.font("Arial", FontWeight.BOLD, 22)).
+             Si Arial n'existe pas sur l'ordinateur, JavaFX garde le gras avec une police par défaut. -->
+        <Label text="Inscription à la bibliothèque" BorderPane.alignment="CENTER"
+               style="-fx-font-family: 'Arial'; -fx-font-size: 22px; -fx-font-weight: bold;">
+            <padding>
+                <Insets top="15.0"/>
+            </padding>
+        </Label>
+    </top>
+
+    <!-- ===================== ZONE CENTRE : le formulaire ===================== -->
+    <center>
+        <!-- Le formulaire : tout est empilé verticalement (VBox), espace de 10 entre les éléments. -->
+        <VBox spacing="10.0">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+            </padding>
+
+            <!-- Nom et prénom côte à côte : deux VBox (label + champ) dans une HBox. -->
+            <HBox spacing="10.0">
+                <!-- HBox.hgrow="ALWAYS" : les deux colonnes se partagent la largeur disponible. -->
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <Label text="Nom :"/>
+                    <!-- maxWidth="Infinity" : le champ peut s'étirer sur toute la largeur de sa colonne. -->
+                    <TextField fx:id="txtNom" maxWidth="Infinity" promptText="Ex. : Dupont"/>
+                </VBox>
+                <VBox spacing="5.0" HBox.hgrow="ALWAYS">
+                    <Label text="Prénom :"/>
+                    <TextField fx:id="txtPrenom" maxWidth="Infinity" promptText="Ex. : Sarah"/>
+                </VBox>
+            </HBox>
+
+            <!-- Numéro d'étudiant (6 chiffres) -->
+            <VBox spacing="5.0">
+                <Label text="Numéro d'étudiant (6 chiffres) :"/>
+                <TextField fx:id="txtNumero" promptText="Ex. : 123456"/>
+            </VBox>
+
+            <!-- Email -->
+            <VBox spacing="5.0">
+                <Label text="Email :"/>
+                <TextField fx:id="txtEmail" promptText="prenom.nom@ecole.be"/>
+            </VBox>
+
+            <!-- Filière : liste déroulante. Les choix sont ajoutés dans le contrôleur (méthode initialize). -->
+            <VBox spacing="5.0">
+                <Label text="Filière :"/>
+                <ComboBox fx:id="cbFiliere" maxWidth="Infinity" promptText="Choisir une filière"/>
+            </VBox>
+
+            <!-- Année d'études : trois boutons radio sur une ligne (HBox), dans le MÊME ToggleGroup. -->
+            <VBox spacing="5.0">
+                <Label text="Année d'études :"/>
+                <HBox spacing="15.0">
+                    <RadioButton text="1re" toggleGroup="$groupeAnnee"/>
+                    <RadioButton text="2e" toggleGroup="$groupeAnnee"/>
+                    <RadioButton text="3e" toggleGroup="$groupeAnnee"/>
+                </HBox>
+            </VBox>
+
+            <!-- Cases à cocher -->
+            <CheckBox fx:id="chkNews" text="Je souhaite recevoir les nouveautés par email"/>
+            <CheckBox fx:id="chkReglement" text="J'accepte le règlement de la bibliothèque"/>
+        </VBox>
+    </center>
+
+    <!-- ===================== ZONE DROITE : la liste des inscrits ===================== -->
+    <right>
+        <!-- Panneau de droite : titre, liste, compteur. Largeur préférée 280.
+             Marge : haut 20, droite 20, bas 20, gauche 0 (comme new Insets(20, 20, 20, 0)). -->
+        <VBox prefWidth="280.0" spacing="8.0">
+            <padding>
+                <Insets bottom="20.0" right="20.0" top="20.0"/>
+            </padding>
+
+            <!-- Titre de la liste : Arial, taille 14, en gras. -->
+            <Label text="Étudiants inscrits"
+                   style="-fx-font-family: 'Arial'; -fx-font-size: 14px; -fx-font-weight: bold;"/>
+
+            <!-- VBox.vgrow="ALWAYS" : la liste prend toute la hauteur libre du panneau.
+                 Ses éléments sont fournis par le contrôleur (liste observable "inscrits"). -->
+            <ListView fx:id="listeInscrits" VBox.vgrow="ALWAYS"/>
+
+            <Label fx:id="lblCompteur" text="0 étudiant inscrit"/>
+        </VBox>
+    </right>
+
+    <!-- ===================== ZONE BAS : message + boutons ===================== -->
+    <bottom>
+        <!-- Zone du bas : message puis boutons côte à côte, le tout centré.
+             Marge : haut 10, droite 20, bas 20, gauche 20. -->
+        <VBox alignment="CENTER" spacing="10.0">
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="10.0"/>
+            </padding>
+
+            <!-- Message vert (succès) ou rouge (erreur) : texte et couleur sont définis dans le contrôleur. -->
+            <Label fx:id="lblMessage" wrapText="true"/>
+
+            <HBox alignment="CENTER" spacing="15.0">
+                <Button fx:id="btnInscrire" prefWidth="120.0" text="Inscrire"/>
+                <Button fx:id="btnReset" prefWidth="120.0" text="Réinitialiser"/>
+                <Button fx:id="btnQuitter" prefWidth="120.0" text="Quitter"/>
+                <Button fx:id="btnExporter" text="Exporter"/>
+                <Button fx:id="btnSupprimer" text="Supprimer la sélection"/>
+
+            </HBox>
+        </VBox>
+    </bottom>
+
+</BorderPane>

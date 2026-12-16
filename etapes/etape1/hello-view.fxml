@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ÉTAPE 1 : une interface minimale, pour vérifier que tout démarre.
+     Elle sera remplacée par l'interface complète à l'étape 3. -->
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+
+<!-- fx:controller : la classe Java qui gère cette vue -->
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="be.bloc3.biblio1.Biblio1Controller">
+    <center>
+        <Label text="Biblio1 démarre correctement !"
+               style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+    </center>
+</BorderPane>

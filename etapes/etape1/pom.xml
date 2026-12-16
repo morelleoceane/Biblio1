@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- ============================================================
+         IDENTITÉ DU PROJET
+         Ce sont les valeurs saisies dans l'assistant IntelliJ
+         (Group = be.bloc3, Artifact = Biblio1).
+         Le nom du package Java (be.bloc3.biblio1) en découle.
+         ============================================================ -->
+    <groupId>be.bloc3</groupId>
+    <artifactId>Biblio1</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <name>Biblio1</name>
+
+    <properties>
+        <!-- UTF-8 : indispensable pour que les accents (é, è, à...) du code
+             et du FXML soient lus correctement. -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+
+        <!-- Version de Java utilisée pour COMPILER : mettre la version de VOTRE JDK (27).
+             Attention : l'ancienne valeur "8" (source/target 8) empêchait de compiler
+             un projet JavaFX, car JavaFX et module-info.java demandent Java 17 minimum. -->
+        <maven.compiler.release>27</maven.compiler.release>
+
+        <!-- Version de JavaFX : on prend celle qui correspond au JDK 27.
+             Elle est définie une seule fois ici et réutilisée plus bas avec ${javafx.version}. -->
+        <javafx.version>27.0.1</javafx.version>
+
+        <junit.version>5.12.1</junit.version>
+    </properties>
+
+    <dependencies>
+        <!-- JavaFX : les contrôles (Button, TextField, ListView...).
+             Cette dépendance amène aussi javafx-graphics et javafx-base. -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-controls</artifactId>
+            <version>${javafx.version}</version>
+        </dependency>
+
+        <!-- Dépendance JavaFX FXML : le chargeur de fichiers FXML (FXMLLoader). -->
+        <dependency>
+            <groupId>org.openjfx</groupId>
+            <artifactId>javafx-fxml</artifactId>
+            <version>${javafx.version}</version>
+        </dependency>
+
+        <!-- (Les dépendances Hibernate, JPA et Oracle seront ajoutées à l'étape 6.) -->
+
+        <!-- JUnit : tests unitaires. Pas utilisé dans cet exercice,
+             on peut les garder ou supprimer ces deux dépendances. -->
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-api</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter-engine</artifactId>
+            <version>${junit.version}</version>
+            <scope>test</scope>
+        </dependency>
+
+
+    </dependencies>
+    <build>
+        <plugins>
+            <!-- Plugin de compilation. La version de Java est lue dans la propriété
+                 maven.compiler.release définie plus haut (plus de source/target 8). -->
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.15.0</version>
+            </plugin>
+
+            <!-- Plugin JavaFX : permet de lancer l'application avec la commande
+                 "mvn clean javafx:run" (ou depuis la fenêtre Maven d'IntelliJ). -->
+            <plugin>
+                <groupId>org.openjfx</groupId>
+                <artifactId>javafx-maven-plugin</artifactId>
+                <version>0.0.8</version>
+                <configuration>
+                    <!-- Classe de démarrage, au format  nom-du-module/classe-complète.
+                         - be.bloc3.biblio1       = le nom du module (module-info.java)
+                         - be.bloc3.biblio1.Launcher = la classe qui contient main()
+                         (l'ancienne valeur pointait vers HelloApplication, qui n'existe plus). -->
+                    <mainClass>be.bloc3.biblio1/be.bloc3.biblio1.Launcher</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>
