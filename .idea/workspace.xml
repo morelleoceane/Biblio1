@@ -55,61 +55,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.1142289313299079" />
-      <entry key="MS500" value="1.6699161014567006" />
-      <entry key="S2" value="3.71978817232273" />
-      <entry key="S5" value="9.115689479082494" />
-      <entry key="S10" value="17.4770337006001" />
-      <entry key="S30" value="35.112246881805426" />
-      <entry key="S60" value="43.86048263355924" />
-      <entry key="M2" value="49.47709497888562" />
-      <entry key="M5" value="55.499468918491964" />
-      <entry key="M10" value="66.57153228439466" />
-      <entry key="M15" value="79.59163236187437" />
-      <entry key="M30" value="115.35846058353444" />
-      <entry key="H1" value="158.84493027404616" />
-      <entry key="H2" value="195.38630634806157" />
-      <entry key="H4" value="219.5682405684065" />
-      <entry key="D1" value="243.6782948265442" />
-      <entry key="W1" value="248.2287998267206" />
+      <entry key="MS100" value="2.3100949971411052E-111" />
+      <entry key="MS500" value="1.2544886743074373E-22" />
+      <entry key="S2" value="5.61847044249693E-6" />
+      <entry key="S5" value="0.012063542063934677" />
+      <entry key="S10" value="0.16058648182369967" />
+      <entry key="S30" value="1.028953042991637" />
+      <entry key="S60" value="1.7256632834746104" />
+      <entry key="M2" value="2.287722133718121" />
+      <entry key="M5" value="4.465736641378081" />
+      <entry key="M10" value="12.916765513872479" />
+      <entry key="M15" value="22.181475130170423" />
+      <entry key="M30" value="41.549632030803174" />
+      <entry key="H1" value="58.58395118888831" />
+      <entry key="H2" value="72.98266299612212" />
+      <entry key="H4" value="109.0796544810279" />
+      <entry key="D1" value="320.7968416564954" />
+      <entry key="W1" value="419.11523762870803" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.900286108861043E-119" />
-      <entry key="S5" value="6.950354649385172E-48" />
-      <entry key="S10" value="3.425017254459525E-24" />
-      <entry key="S30" value="2.4231128065760913E-8" />
-      <entry key="S60" value="2.8409553087541177E-4" />
-      <entry key="M2" value="0.0488336153053592" />
-      <entry key="M5" value="1.8183442455356038" />
-      <entry key="M10" value="8.780619618333382" />
-      <entry key="M15" value="17.64994174496341" />
-      <entry key="M30" value="43.240894815449074" />
-      <entry key="H1" value="75.20921856635964" />
-      <entry key="H2" value="102.26605731506446" />
-      <entry key="H4" value="120.19134066286561" />
-      <entry key="D1" value="138.05809101410514" />
-      <entry key="W1" value="141.4288024316219" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0000000000000002" />
+      <entry key="S10" value="1.0000000176335722" />
+      <entry key="S30" value="1.0026028358497485" />
+      <entry key="S60" value="1.051040956183876" />
+      <entry key="M2" value="1.2428495671642816" />
+      <entry key="M5" value="2.826079935163824" />
+      <entry key="M10" value="8.736095523162517" />
+      <entry key="M15" value="15.090729452923465" />
+      <entry key="M30" value="28.394006641038246" />
+      <entry key="H1" value="40.18974789168516" />
+      <entry key="H2" value="49.57467906059196" />
+      <entry key="H4" value="68.75001373816741" />
+      <entry key="D1" value="177.71914362553954" />
+      <entry key="W1" value="228.67127955220903" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9726552369487341" />
-      <entry key="MS500" value="1.0655282029990831" />
-      <entry key="S2" value="3.2889700340635977" />
-      <entry key="S5" value="8.891734845001778" />
-      <entry key="S10" value="17.351780803415693" />
-      <entry key="S30" value="35.06531468557737" />
-      <entry key="S60" value="43.83623961024005" />
-      <entry key="M2" value="49.51215282017879" />
-      <entry key="M5" value="57.294774339894786" />
-      <entry key="M10" value="75.30639569781621" />
-      <entry key="M15" value="97.18350562104575" />
-      <entry key="M30" value="158.53331238900955" />
-      <entry key="H1" value="233.99912352366758" />
-      <entry key="H2" value="297.6157274393839" />
-      <entry key="H4" value="339.73826597185445" />
-      <entry key="D1" value="381.73233758610814" />
-      <entry key="W1" value="389.65701060388284" />
+      <entry key="MS100" value="0.005920767837931244" />
+      <entry key="MS500" value="0.3584888120039568" />
+      <entry key="S2" value="0.7737863914702537" />
+      <entry key="S5" value="0.9127142106225582" />
+      <entry key="S10" value="1.0976593112331017" />
+      <entry key="S30" value="1.9894104258405594" />
+      <entry key="S60" value="2.747500059335206" />
+      <entry key="M2" value="3.5112068093135003" />
+      <entry key="M5" value="7.274035728784957" />
+      <entry key="M10" value="21.623172359103265" />
+      <entry key="M15" value="37.2362182738863" />
+      <entry key="M30" value="69.90792638018155" />
+      <entry key="H1" value="98.74779926248975" />
+      <entry key="H2" value="122.54113427143764" />
+      <entry key="H4" value="177.81814408846023" />
+      <entry key="D1" value="498.5108275204346" />
+      <entry key="W1" value="647.7855648174493" />
     </decayedShown>
   </component>
   <component name="PhpWorkspaceProjectConfiguration" interpreter_name="PHP" />
@@ -125,29 +125,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.Biblio1.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Launcher.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/lobeo/Desktop/COURS/Progra-Avan/Biblio1&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Biblio1.executor": "Run",
+    "Application.Launcher.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/lobeo/Desktop/COURS/Progra-Avan/Biblio1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -172,7 +172,7 @@
       <workItem from="1796897953545" duration="325000" />
       <workItem from="1797254672853" duration="2224000" />
       <workItem from="1797256990164" duration="1489000" />
-      <workItem from="1797377650099" duration="5560000" />
+      <workItem from="1797377650099" duration="10657000" />
     </task>
     <servers />
   </component>

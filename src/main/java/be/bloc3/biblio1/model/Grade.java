@@ -12,7 +12,8 @@ public enum Grade {
         this.libelle = libelle;
     }
 
-    public String getLibelle() {
+    @Override
+    public String toString() {
         return libelle;
     }
 }

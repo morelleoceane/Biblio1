@@ -11,7 +11,8 @@ public enum StatutInscription {
         this.libelle = libelle;
     }
 
-    public String getLibelle() {
+    @Override
+    public String toString() {
         return libelle;
     }
 }

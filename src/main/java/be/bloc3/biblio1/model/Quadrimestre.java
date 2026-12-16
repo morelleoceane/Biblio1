@@ -12,7 +12,8 @@ public enum Quadrimestre {
         this.libelle = libelle;
     }
 
-    public String getLibelle() {
+   @Override
+   public String toString() {
         return libelle;
     }
 }

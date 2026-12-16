@@ -3,7 +3,6 @@ package be.bloc3.biblio1.model;
 
 import jakarta.persistence.*;
 
-import javax.management.relation.Role;
 
 @Entity
 @Table(name ="UTILISATEURS")
